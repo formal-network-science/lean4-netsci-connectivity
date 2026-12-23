@@ -29,12 +29,12 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. Algebraic connectivity and effective resistance](#1-algebraic-connectivity-and-effective-resistance) | 11 | 0 | 0 | 0 | 11 |
-| [2. Edge connectivity augmentation](#2-edge-connectivity-augmentation) | 11 | 0 | 0 | 0 | 11 |
-| [3. Spectral radius and vulnerability](#3-spectral-radius-and-vulnerability) | 7 | 0 | 0 | 0 | 7 |
-| [4. Diameter and distances](#4-diameter-and-distances) | 4 | 0 | 0 | 0 | 4 |
-| [5. Critical vertices and edges](#5-critical-vertices-and-edges) | 6 | 0 | 0 | 0 | 6 |
-| **All** | **39** | **0** | **0** | **0** | **39** |
+| [1. Algebraic connectivity and effective resistance](#1-algebraic-connectivity-and-effective-resistance) | 13 | 0 | 0 | 0 | 13 |
+| [2. Edge connectivity augmentation](#2-edge-connectivity-augmentation) | 15 | 0 | 0 | 0 | 15 |
+| [3. Spectral radius and vulnerability](#3-spectral-radius-and-vulnerability) | 8 | 0 | 0 | 0 | 8 |
+| [4. Diameter and distances](#4-diameter-and-distances) | 7 | 0 | 0 | 0 | 7 |
+| [5. Critical vertices and edges](#5-critical-vertices-and-edges) | 10 | 0 | 0 | 0 | 10 |
+| **All** | **53** | **0** | **0** | **0** | **53** |
 
 <!-- END catalog:summary -->
 
@@ -58,8 +58,10 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Ghosh, Boyd, Saberi (2008), [Minimizing Effective Resistance of a Graph](https://doi.org/10.1137/050645452)
 - [ ] Göring, Helmberg, Wappler (2008), [Embedded in the Shadow of the Separator](https://doi.org/10.1137/050639430)
 - [ ] Mosk-Aoyama (2008), [Maximum algebraic connectivity augmentation is NP-hard](https://doi.org/10.1016/j.orl.2008.09.001)
+- [ ] Wang, Van Mieghem (2008), [Algebraic connectivity optimization via link addition](https://doi.org/10.4108/icst.bionetics2008.4691)
 - [ ] Kolla, Makarychev, Saberi, Teng (2010), [Subgraph sparsification and nearly optimal ultrasparsifiers](https://doi.org/10.1145/1806689.1806699)
 - [ ] Ellens, Spieksma, Van Mieghem, Jamakovic, Kooij (2011), [Effective graph resistance](https://doi.org/10.1016/j.laa.2011.02.024)
+- [ ] Wang, Pournaras, Kooij, Van Mieghem (2014), [Improving robustness of complex networks via the effective graph resistance](https://doi.org/10.1140/epjb/e2014-50276-0)
 - [ ] Kolokolnikov (2015), [Maximizing algebraic connectivity for certain families of graphs](https://doi.org/10.1016/j.laa.2014.12.023)
 - [ ] Summers, Shames, Lygeros, Dörfler (2015), [Topology design for optimal network coherence](https://doi.org/10.1109/ecc.2015.7330605)
 - [ ] Li, Patterson, Yi, Zhang (2020), [Maximizing the Number of Spanning Trees in a Connected Graph](https://doi.org/10.1109/tit.2019.2940263)
@@ -68,10 +70,14 @@ The starred papers (★) are a shorter route through the field.
 ### 2. Edge connectivity augmentation
 
 - [ ] Eswaran, Tarjan (1976), [Augmentation Problems](https://doi.org/10.1137/0205044)
+- [ ] Frederickson, Ja’Ja’ (1981), [Approximation Algorithms for Several Graph Augmentation Problems](https://doi.org/10.1137/0210019)
+- [ ] ★ Watanabe, Nakamura (1987), [Edge-connectivity augmentation problems](https://doi.org/10.1016/0022-0000(87)90038-9)
 - [ ] Frank (1992), [Augmenting Graphs to Meet Edge-Connectivity Requirements](https://doi.org/10.1137/0405003)
 - [ ] Khuller, Thurimella (1993), [Approximation Algorithms for Graph Augmentation](https://doi.org/10.1006/jagm.1993.1010)
 - [ ] Khuller, Vishkin (1994), [Biconnectivity approximations and graph carvings](https://doi.org/10.1145/174652.174654)
 - [ ] Frank, Jordán (1995), [Minimal Edge-Coverings of Pairs of Sets](https://doi.org/10.1006/jctb.1995.1044)
+- [ ] Naor, Gusfield, Martel (1997), [A Fast Algorithm for Optimally Increasing the Edge Connectivity](https://doi.org/10.1137/s0097539792234226)
+- [ ] Jain (2001), [A Factor 2 Approximation Algorithm for the Generalized Steiner Network Problem](https://doi.org/10.1007/s004930170004)
 - [ ] Jackson, Jordán (2005), [Independence free graphs and vertex connectivity augmentation](https://doi.org/10.1016/j.jctb.2004.01.004)
 - [ ] Végh (2011), [Augmenting Undirected Node-Connectivity by One](https://doi.org/10.1137/100787507)
 - [ ] ★ Byrka, Grandoni, Jabal Ameli (2020), [Breaching the 2-approximation barrier for connectivity augmentation: a reduction to Steiner tree](https://doi.org/10.1145/3357713.3384301)
@@ -86,11 +92,15 @@ The starred papers (★) are a shorter route through the field.
 - [ ] Van Mieghem, Stevanović, Kuipers, Li, van de Bovenkamp, Liu, Wang (2011), [Decreasing the spectral radius of a graph by link removals](https://doi.org/10.1103/PhysRevE.84.016101)
 - [ ] Wu, Barahona, Tan, Deng (2011), [Spectral Measure of Structural Robustness in Complex Networks](https://doi.org/10.1109/tsmca.2011.2116117)
 - [ ] Tong, Prakash, Eliassi-Rad, Faloutsos, Faloutsos (2012), [Gelling, and melting, large graphs by edge manipulation](https://doi.org/10.1145/2396761.2396795)
+- [ ] Chan, Akoglu, Tong (2014), [Make It or Break It: Manipulating Robustness in Large Networks](https://doi.org/10.1137/1.9781611973440.37)
 - [ ] Chen, Tong, Prakash, Tsourakakis, Eliassi-Rad, Faloutsos, Chau (2016), [Node Immunization on Large Graphs: Theory and Algorithms](https://doi.org/10.1109/tkde.2015.2465378)
 - [ ] Chen, Peng, Ying, Tong (2018), [Network Connectivity Optimization: Fundamental Limits and Effective Algorithms](https://doi.org/10.1145/3219819.3220019)
 
 ### 4. Diameter and distances
 
+- [ ] Chung, Garey (1984), [Diameter bounds for altered graphs](https://doi.org/10.1002/jgt.3190080408)
+- [ ] Schoone, Bodlaender, van Leeuwen (1987), [Diameter increase caused by edge deletion](https://doi.org/10.1002/jgt.3190110315)
+- [ ] Li, McCormick, Simchi-Levi (1992), [On the minimum-cardinality-bounded-diameter and the bounded-cardinality-minimum-diameter edge addition problems](https://doi.org/10.1016/0167-6377(92)90007-p)
 - [ ] Alon, Gyárfás, Ruszinkó (2000), [Decreasing the diameter of bounded degree graphs](https://doi.org/10.1002/1097-0118(200011)35:3<161::aid-jgt1>3.0.co;2-y)
 - [ ] Demaine, Zadimoghaddam (2010), [Minimizing the Diameter of a Network Using Shortcut Edges](https://doi.org/10.1007/978-3-642-13731-0_39)
 - [ ] Crescenzi, D'Angelo, Severini, Velaj (2016), [Greedily Improving Our Own Closeness Centrality in a Network](https://doi.org/10.1145/2953882)
@@ -98,10 +108,14 @@ The starred papers (★) are a shorter route through the field.
 
 ### 5. Critical vertices and edges
 
+- [ ] Cunningham (1985), [Optimal attack and reinforcement of a network](https://doi.org/10.1145/3828.3829)
+- [ ] Phillips (1993), [The network inhibition problem](https://doi.org/10.1145/167088.167286)
+- [ ] Wood (1993), [Deterministic network interdiction](https://doi.org/10.1016/0895-7177(93)90236-r)
 - [ ] Borgatti (2006), [Identifying sets of key players in a social network](https://doi.org/10.1007/s10588-006-7084-x)
 - [ ] Janson, Thomason (2008), [Dismantling Sparse Random Graphs](https://doi.org/10.1017/s0963548307008802)
 - [ ] Arulselvan, Commander, Elefteriadou, Pardalos (2009), [Detecting critical nodes in sparse graphs](https://doi.org/10.1016/j.cor.2008.08.016)
 - [ ] Di Summa, Grosso, Locatelli (2011), [Complexity of the critical node problem over trees](https://doi.org/10.1016/j.cor.2011.02.016)
+- [ ] Addis, Di Summa, Grosso (2013), [Identifying critical nodes in undirected graphs: Complexity results and polynomial algorithms for the case of bounded treewidth](https://doi.org/10.1016/j.dam.2013.03.021)
 - [ ] ★ Morone, Makse (2015), [Influence maximization in complex networks through optimal percolation](https://doi.org/10.1038/nature14604)
 - [ ] Braunstein, Dall’Asta, Semerjian, Zdeborová (2016), [Network dismantling](https://doi.org/10.1073/pnas.1605083113)
 

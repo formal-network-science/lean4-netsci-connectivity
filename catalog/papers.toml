@@ -52,3 +52,505 @@ title = "Diameter and distances"
 [[family]]
 id = 5
 title = "Critical vertices and edges"
+
+# ---------------------------------------------------------------------------------------------
+# 1. Algebraic connectivity and effective resistance
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "ghosh2006"
+family = 1
+order = 1
+authors = "Ghosh, Boyd"
+year = "2006"
+title = "Growing Well-connected Graphs"
+url = "https://doi.org/10.1109/cdc.2006.377282"
+kind = "theory+algorithm"
+root = "Ghosh2006"
+status = "todo"
+note = "In the 45th IEEE Conference on Decision and Control (CDC 2006), pp. 6605-6611."
+
+[[paper]]
+id = "sun2006"
+family = 1
+order = 2
+authors = "Sun, Boyd, Xiao, Diaconis"
+year = "2006"
+title = "The Fastest Mixing Markov Process on a Graph and a Connection to a Maximum Variance Unfolding Problem"
+url = "https://doi.org/10.1137/s0036144504443821"
+kind = "theory"
+root = "Sun2006"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "ghosh2008"
+family = 1
+order = 3
+authors = "Ghosh, Boyd, Saberi"
+year = "2008"
+title = "Minimizing Effective Resistance of a Graph"
+url = "https://doi.org/10.1137/050645452"
+kind = "theory+algorithm"
+root = "Ghosh2008"
+status = "todo"
+
+[[paper]]
+id = "goring2008"
+family = 1
+order = 4
+authors = "Göring, Helmberg, Wappler"
+year = "2008"
+title = "Embedded in the Shadow of the Separator"
+url = "https://doi.org/10.1137/050639430"
+kind = "theory"
+root = "Goring2008"
+status = "todo"
+
+[[paper]]
+id = "mosk-aoyama2008"
+family = 1
+order = 5
+authors = "Mosk-Aoyama"
+year = "2008"
+title = "Maximum algebraic connectivity augmentation is NP-hard"
+url = "https://doi.org/10.1016/j.orl.2008.09.001"
+kind = "theory"
+root = "MoskAoyama2008"
+status = "todo"
+
+[[paper]]
+id = "kolla2010"
+family = 1
+order = 6
+authors = "Kolla, Makarychev, Saberi, Teng"
+year = "2010"
+title = "Subgraph sparsification and nearly optimal ultrasparsifiers"
+url = "https://doi.org/10.1145/1806689.1806699"
+kind = "theory"
+root = "Kolla2010"
+status = "todo"
+note = "In the 42nd ACM Symposium on Theory of Computing (STOC 2010), pp. 57-66."
+
+[[paper]]
+id = "ellens2011"
+family = 1
+order = 7
+authors = "Ellens, Spieksma, Van Mieghem, Jamakovic, Kooij"
+year = "2011"
+title = "Effective graph resistance"
+url = "https://doi.org/10.1016/j.laa.2011.02.024"
+kind = "theory"
+root = "Ellens2011"
+status = "todo"
+
+[[paper]]
+id = "kolokolnikov2015"
+family = 1
+order = 8
+authors = "Kolokolnikov"
+year = "2015"
+title = "Maximizing algebraic connectivity for certain families of graphs"
+url = "https://doi.org/10.1016/j.laa.2014.12.023"
+kind = "theory"
+root = "Kolokolnikov2015"
+status = "todo"
+
+[[paper]]
+id = "summers2015"
+family = 1
+order = 9
+authors = "Summers, Shames, Lygeros, Dörfler"
+year = "2015"
+title = "Topology design for optimal network coherence"
+url = "https://doi.org/10.1109/ecc.2015.7330605"
+kind = "theory"
+root = "Summers2015"
+status = "todo"
+note = "In the 2015 European Control Conference (ECC 2015), pp. 575-580."
+
+[[paper]]
+id = "li2020-spanning-trees"
+family = 1
+order = 10
+authors = "Li, Patterson, Yi, Zhang"
+year = "2020"
+title = "Maximizing the Number of Spanning Trees in a Connected Graph"
+url = "https://doi.org/10.1109/tit.2019.2940263"
+kind = "theory"
+root = "Li2020SpanningTrees"
+status = "todo"
+
+[[paper]]
+id = "olesker-taylor2024"
+family = 1
+order = 11
+authors = "Olesker-Taylor, Zanetti"
+year = "2024"
+title = "Geometric bounds on the fastest mixing Markov chain"
+url = "https://doi.org/10.1007/s00440-023-01257-x"
+kind = "theory"
+root = "OleskerTaylor2024"
+status = "todo"
+
+# ---------------------------------------------------------------------------------------------
+# 2. Edge connectivity augmentation
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "eswaran1976"
+family = 2
+order = 1
+authors = "Eswaran, Tarjan"
+year = "1976"
+title = "Augmentation Problems"
+url = "https://doi.org/10.1137/0205044"
+kind = "theory+algorithm"
+root = "Eswaran1976"
+status = "todo"
+
+[[paper]]
+id = "frank1992"
+family = 2
+order = 2
+authors = "Frank"
+year = "1992"
+title = "Augmenting Graphs to Meet Edge-Connectivity Requirements"
+url = "https://doi.org/10.1137/0405003"
+kind = "theory+algorithm"
+root = "Frank1992"
+status = "todo"
+
+[[paper]]
+id = "khuller1993"
+family = 2
+order = 3
+authors = "Khuller, Thurimella"
+year = "1993"
+title = "Approximation Algorithms for Graph Augmentation"
+url = "https://doi.org/10.1006/jagm.1993.1010"
+kind = "theory+algorithm"
+root = "Khuller1993"
+status = "todo"
+
+[[paper]]
+id = "khuller1994"
+family = 2
+order = 4
+authors = "Khuller, Vishkin"
+year = "1994"
+title = "Biconnectivity approximations and graph carvings"
+url = "https://doi.org/10.1145/174652.174654"
+kind = "theory+algorithm"
+root = "Khuller1994"
+status = "todo"
+
+[[paper]]
+id = "frank1995"
+family = 2
+order = 5
+authors = "Frank, Jordán"
+year = "1995"
+title = "Minimal Edge-Coverings of Pairs of Sets"
+url = "https://doi.org/10.1006/jctb.1995.1044"
+kind = "theory+algorithm"
+root = "Frank1995"
+status = "todo"
+
+[[paper]]
+id = "jackson2005"
+family = 2
+order = 6
+authors = "Jackson, Jordán"
+year = "2005"
+title = "Independence free graphs and vertex connectivity augmentation"
+url = "https://doi.org/10.1016/j.jctb.2004.01.004"
+kind = "theory+algorithm"
+root = "Jackson2005"
+status = "todo"
+
+[[paper]]
+id = "vegh2011"
+family = 2
+order = 7
+authors = "Végh"
+year = "2011"
+title = "Augmenting Undirected Node-Connectivity by One"
+url = "https://doi.org/10.1137/100787507"
+kind = "theory+algorithm"
+root = "Vegh2011"
+status = "todo"
+
+[[paper]]
+id = "byrka2020"
+family = 2
+order = 8
+authors = "Byrka, Grandoni, Jabal Ameli"
+year = "2020"
+title = "Breaching the 2-approximation barrier for connectivity augmentation: a reduction to Steiner tree"
+url = "https://doi.org/10.1145/3357713.3384301"
+kind = "theory"
+root = "Byrka2020"
+status = "todo"
+starred = true
+note = "In the 52nd Annual ACM SIGACT Symposium on Theory of Computing (STOC 2020), pp. 815-825."
+
+[[paper]]
+id = "cen2022"
+family = 2
+order = 9
+authors = "Cen, Li, Panigrahi"
+year = "2022"
+title = "Augmenting Edge Connectivity via Isolating Cuts"
+url = "https://doi.org/10.1137/1.9781611977073.127"
+kind = "theory"
+root = "Cen2022"
+status = "todo"
+note = "In the 2022 Annual ACM-SIAM Symposium on Discrete Algorithms (SODA 2022), pp. 3237-3252."
+
+[[paper]]
+id = "traub2022"
+family = 2
+order = 10
+authors = "Traub, Zenklusen"
+year = "2022"
+title = "A Better-Than-2 Approximation for Weighted Tree Augmentation"
+url = "https://doi.org/10.1109/focs52979.2021.00010"
+kind = "theory"
+root = "Traub2022"
+status = "todo"
+note = "In the 62nd Annual IEEE Symposium on Foundations of Computer Science (FOCS 2021), pp. 1-12."
+
+[[paper]]
+id = "traub2023"
+family = 2
+order = 11
+authors = "Traub, Zenklusen"
+year = "2023"
+title = "A (1.5+ε)-Approximation Algorithm for Weighted Connectivity Augmentation"
+url = "https://doi.org/10.1145/3564246.3585122"
+kind = "theory"
+root = "Traub2023"
+status = "todo"
+note = "In the 55th Annual ACM Symposium on Theory of Computing (STOC 2023), pp. 1820-1833."
+
+# ---------------------------------------------------------------------------------------------
+# 3. Spectral radius and vulnerability
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "milanese2010"
+family = 3
+order = 1
+authors = "Milanese, Sun, Nishikawa"
+year = "2010"
+title = "Approximating spectral impact of structural perturbations in large networks"
+url = "https://doi.org/10.1103/PhysRevE.81.046112"
+kind = "theory"
+root = "Milanese2010"
+status = "todo"
+
+[[paper]]
+id = "tong2010"
+family = 3
+order = 2
+authors = "Tong, Prakash, Tsourakakis, Eliassi-Rad, Faloutsos, Chau"
+year = "2010"
+title = "On the Vulnerability of Large Graphs"
+url = "https://doi.org/10.1109/icdm.2010.54"
+kind = "theory+algorithm"
+root = "Tong2010"
+status = "todo"
+note = "In the 2010 IEEE International Conference on Data Mining (ICDM 2010), pp. 1091-1096."
+
+[[paper]]
+id = "van-mieghem2011"
+family = 3
+order = 3
+authors = "Van Mieghem, Stevanović, Kuipers, Li, van de Bovenkamp, Liu, Wang"
+year = "2011"
+title = "Decreasing the spectral radius of a graph by link removals"
+url = "https://doi.org/10.1103/PhysRevE.84.016101"
+kind = "theory"
+root = "VanMieghem2011"
+status = "todo"
+
+[[paper]]
+id = "wu2011"
+family = 3
+order = 4
+authors = "Wu, Barahona, Tan, Deng"
+year = "2011"
+title = "Spectral Measure of Structural Robustness in Complex Networks"
+url = "https://doi.org/10.1109/tsmca.2011.2116117"
+kind = "theory+method"
+root = "Wu2011"
+status = "todo"
+
+[[paper]]
+id = "tong2012"
+family = 3
+order = 5
+authors = "Tong, Prakash, Eliassi-Rad, Faloutsos, Faloutsos"
+year = "2012"
+title = "Gelling, and melting, large graphs by edge manipulation"
+url = "https://doi.org/10.1145/2396761.2396795"
+kind = "theory+algorithm"
+root = "Tong2012"
+status = "todo"
+note = "In the 21st ACM International Conference on Information and Knowledge Management (CIKM 2012), pp. 245-254."
+
+[[paper]]
+id = "chen2016-immunization"
+family = 3
+order = 6
+authors = "Chen, Tong, Prakash, Tsourakakis, Eliassi-Rad, Faloutsos, Chau"
+year = "2016"
+title = "Node Immunization on Large Graphs: Theory and Algorithms"
+url = "https://doi.org/10.1109/tkde.2015.2465378"
+kind = "theory+algorithm"
+root = "Chen2016Immunization"
+status = "todo"
+
+[[paper]]
+id = "chen2018-network"
+family = 3
+order = 7
+authors = "Chen, Peng, Ying, Tong"
+year = "2018"
+title = "Network Connectivity Optimization: Fundamental Limits and Effective Algorithms"
+url = "https://doi.org/10.1145/3219819.3220019"
+kind = "theory+algorithm"
+root = "Chen2018Network"
+status = "todo"
+note = "In the 24th ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD 2018), pp. 1167-1176."
+
+# ---------------------------------------------------------------------------------------------
+# 4. Diameter and distances
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "alon2000"
+family = 4
+order = 1
+authors = "Alon, Gyárfás, Ruszinkó"
+year = "2000"
+title = "Decreasing the diameter of bounded degree graphs"
+url = "https://doi.org/10.1002/1097-0118(200011)35:3<161::aid-jgt1>3.0.co;2-y"
+kind = "theory"
+root = "Alon2000"
+status = "todo"
+
+[[paper]]
+id = "demaine2010"
+family = 4
+order = 2
+authors = "Demaine, Zadimoghaddam"
+year = "2010"
+title = "Minimizing the Diameter of a Network Using Shortcut Edges"
+url = "https://doi.org/10.1007/978-3-642-13731-0_39"
+kind = "theory+algorithm"
+root = "Demaine2010"
+status = "todo"
+note = "In Algorithm Theory (SWAT 2010), Lecture Notes in Computer Science 6139, pp. 420-431."
+
+[[paper]]
+id = "crescenzi2016"
+family = 4
+order = 3
+authors = "Crescenzi, D'Angelo, Severini, Velaj"
+year = "2016"
+title = "Greedily Improving Our Own Closeness Centrality in a Network"
+url = "https://doi.org/10.1145/2953882"
+kind = "theory+algorithm"
+root = "Crescenzi2016"
+status = "todo"
+
+[[paper]]
+id = "bergamini2018"
+family = 4
+order = 4
+authors = "Bergamini, Crescenzi, D'Angelo, Meyerhenke, Severini, Velaj"
+year = "2018"
+title = "Improving the Betweenness Centrality of a Node by Adding Links"
+url = "https://doi.org/10.1145/3166071"
+kind = "theory"
+root = "Bergamini2018"
+status = "todo"
+
+# ---------------------------------------------------------------------------------------------
+# 5. Critical vertices and edges
+# ---------------------------------------------------------------------------------------------
+
+[[paper]]
+id = "borgatti2006"
+family = 5
+order = 1
+authors = "Borgatti"
+year = "2006"
+title = "Identifying sets of key players in a social network"
+url = "https://doi.org/10.1007/s10588-006-7084-x"
+kind = "method"
+root = "Borgatti2006"
+status = "todo"
+
+[[paper]]
+id = "janson2008-dismantling"
+family = 5
+order = 2
+authors = "Janson, Thomason"
+year = "2008"
+title = "Dismantling Sparse Random Graphs"
+url = "https://doi.org/10.1017/s0963548307008802"
+kind = "theory"
+root = "Janson2008Dismantling"
+status = "todo"
+
+[[paper]]
+id = "arulselvan2009"
+family = 5
+order = 3
+authors = "Arulselvan, Commander, Elefteriadou, Pardalos"
+year = "2009"
+title = "Detecting critical nodes in sparse graphs"
+url = "https://doi.org/10.1016/j.cor.2008.08.016"
+kind = "theory+algorithm"
+root = "Arulselvan2009"
+status = "todo"
+
+[[paper]]
+id = "di-summa2011"
+family = 5
+order = 4
+authors = "Di Summa, Grosso, Locatelli"
+year = "2011"
+title = "Complexity of the critical node problem over trees"
+url = "https://doi.org/10.1016/j.cor.2011.02.016"
+kind = "theory+algorithm"
+root = "DiSumma2011"
+status = "todo"
+
+[[paper]]
+id = "morone2015"
+family = 5
+order = 5
+authors = "Morone, Makse"
+year = "2015"
+title = "Influence maximization in complex networks through optimal percolation"
+url = "https://doi.org/10.1038/nature14604"
+kind = "theory+algorithm"
+root = "Morone2015"
+status = "todo"
+starred = true
+
+[[paper]]
+id = "braunstein2016"
+family = 5
+order = 6
+authors = "Braunstein, Dall’Asta, Semerjian, Zdeborová"
+year = "2016"
+title = "Network dismantling"
+url = "https://doi.org/10.1073/pnas.1605083113"
+kind = "theory"
+root = "Braunstein2016"
+status = "todo"

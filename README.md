@@ -4,7 +4,8 @@
 
 Lean 4 formalizations of papers on connectivity optimization: the changes of the edges or vertices of a
 network that raise or lower its algebraic connectivity, its effective resistance, its edge
-connectivity or its spectral radius.
+connectivity, its spectral radius or its distances, and the vertices and edges whose removal breaks it
+apart.
 
 This repository is a hub of methods in the collection rooted at
 [lean4-netsci](https://github.com/formal-network-science/lean4-netsci). It holds the library
@@ -31,6 +32,8 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 | [1. Algebraic connectivity and effective resistance](#1-algebraic-connectivity-and-effective-resistance) | 0 | 0 | 0 | 0 | 0 |
 | [2. Edge connectivity augmentation](#2-edge-connectivity-augmentation) | 0 | 0 | 0 | 0 | 0 |
 | [3. Spectral radius and vulnerability](#3-spectral-radius-and-vulnerability) | 0 | 0 | 0 | 0 | 0 |
+| [4. Diameter and distances](#4-diameter-and-distances) | 0 | 0 | 0 | 0 | 0 |
+| [5. Critical vertices and edges](#5-critical-vertices-and-edges) | 0 | 0 | 0 | 0 | 0 |
 | **All** | **0** | **0** | **0** | **0** | **0** |
 
 <!-- END catalog:summary -->
@@ -53,6 +56,12 @@ spectra are in [lean4-netsci-spectral](https://github.com/formal-network-science
 
 
 ### 3. Spectral radius and vulnerability
+
+
+### 4. Diameter and distances
+
+
+### 5. Critical vertices and edges
 
 <!-- END catalog:papers -->
 

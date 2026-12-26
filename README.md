@@ -31,10 +31,10 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 | --- | ---: | ---: | ---: | ---: | ---: |
 | [1. Algebraic connectivity and effective resistance](#1-algebraic-connectivity-and-effective-resistance) | 13 | 0 | 0 | 0 | 13 |
 | [2. Edge connectivity augmentation](#2-edge-connectivity-augmentation) | 15 | 0 | 0 | 0 | 15 |
-| [3. Spectral radius and vulnerability](#3-spectral-radius-and-vulnerability) | 8 | 0 | 0 | 0 | 8 |
+| [3. Spectral radius and vulnerability](#3-spectral-radius-and-vulnerability) | 8 | 1 | 0 | 0 | 7 |
 | [4. Diameter and distances](#4-diameter-and-distances) | 7 | 0 | 0 | 0 | 7 |
 | [5. Critical vertices and edges](#5-critical-vertices-and-edges) | 10 | 0 | 0 | 0 | 10 |
-| **All** | **53** | **0** | **0** | **0** | **53** |
+| **All** | **53** | **1** | **0** | **0** | **52** |
 
 <!-- END catalog:summary -->
 
@@ -88,7 +88,7 @@ The starred papers (★) are a shorter route through the field.
 ### 3. Spectral radius and vulnerability
 
 - [ ] Milanese, Sun, Nishikawa (2010), [Approximating spectral impact of structural perturbations in large networks](https://doi.org/10.1103/PhysRevE.81.046112)
-- [ ] Tong, Prakash, Tsourakakis, Eliassi-Rad, Faloutsos, Chau (2010), [On the Vulnerability of Large Graphs](https://doi.org/10.1109/icdm.2010.54)
+- [x] Tong, Prakash, Tsourakakis, Eliassi-Rad, Faloutsos, Chau (2010), [On the Vulnerability of Large Graphs](https://doi.org/10.1109/icdm.2010.54): [lean4-tong2010](https://github.com/formal-network-science/lean4-tong2010)
 - [ ] Van Mieghem, Stevanović, Kuipers, Li, van de Bovenkamp, Liu, Wang (2011), [Decreasing the spectral radius of a graph by link removals](https://doi.org/10.1103/PhysRevE.84.016101)
 - [ ] Wu, Barahona, Tan, Deng (2011), [Spectral Measure of Structural Robustness in Complex Networks](https://doi.org/10.1109/tsmca.2011.2116117)
 - [ ] Tong, Prakash, Eliassi-Rad, Faloutsos, Faloutsos (2012), [Gelling, and melting, large graphs by edge manipulation](https://doi.org/10.1145/2396761.2396795)

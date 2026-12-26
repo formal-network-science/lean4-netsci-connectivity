@@ -434,7 +434,8 @@ title = "On the Vulnerability of Large Graphs"
 url = "https://doi.org/10.1109/icdm.2010.54"
 kind = "theory+algorithm"
 root = "Tong2010"
-status = "todo"
+status = "formalized"
+commit = "80857268d304fa31743f32faf5fd21da271ef4eb"
 note = "In the 2010 IEEE International Conference on Data Mining (ICDM 2010), pp. 1091-1096."
 
 [[paper]]

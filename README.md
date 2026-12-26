@@ -29,12 +29,12 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| [1. Algebraic connectivity and effective resistance](#1-algebraic-connectivity-and-effective-resistance) | 13 | 0 | 0 | 0 | 13 |
+| [1. Algebraic connectivity and effective resistance](#1-algebraic-connectivity-and-effective-resistance) | 13 | 1 | 0 | 0 | 12 |
 | [2. Edge connectivity augmentation](#2-edge-connectivity-augmentation) | 15 | 0 | 0 | 0 | 15 |
 | [3. Spectral radius and vulnerability](#3-spectral-radius-and-vulnerability) | 8 | 1 | 0 | 0 | 7 |
 | [4. Diameter and distances](#4-diameter-and-distances) | 7 | 0 | 0 | 0 | 7 |
 | [5. Critical vertices and edges](#5-critical-vertices-and-edges) | 10 | 0 | 0 | 0 | 10 |
-| **All** | **53** | **1** | **0** | **0** | **52** |
+| **All** | **53** | **2** | **0** | **0** | **51** |
 
 <!-- END catalog:summary -->
 
@@ -53,7 +53,7 @@ The starred papers (★) are a shorter route through the field.
 
 ### 1. Algebraic connectivity and effective resistance
 
-- [ ] Ghosh, Boyd (2006), [Growing Well-connected Graphs](https://doi.org/10.1109/cdc.2006.377282)
+- [x] Ghosh, Boyd (2006), [Growing Well-connected Graphs](https://doi.org/10.1109/cdc.2006.377282): [lean4-ghosh2006](https://github.com/formal-network-science/lean4-ghosh2006)
 - [ ] ★ Sun, Boyd, Xiao, Diaconis (2006), [The Fastest Mixing Markov Process on a Graph and a Connection to a Maximum Variance Unfolding Problem](https://doi.org/10.1137/s0036144504443821)
 - [ ] Ghosh, Boyd, Saberi (2008), [Minimizing Effective Resistance of a Graph](https://doi.org/10.1137/050645452)
 - [ ] Göring, Helmberg, Wappler (2008), [Embedded in the Shadow of the Separator](https://doi.org/10.1137/050639430)

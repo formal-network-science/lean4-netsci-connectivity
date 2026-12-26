@@ -68,7 +68,7 @@ url = "https://doi.org/10.1109/cdc.2006.377282"
 kind = "theory+algorithm"
 root = "Ghosh2006"
 status = "formalized"
-commit = "ee674ed95041f59e11952a0d05bf3d7eabeaf736"
+commit = "537021835578ff5cd0d667ff29f7722b003b59df"
 builds_on = ["fiedler1973"]
 note = "In the 45th IEEE Conference on Decision and Control (CDC 2006), pp. 6605-6611."
 

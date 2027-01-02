@@ -30,11 +30,11 @@ by the paper's own arguments, and an audit reports its errors and gaps.
 | Family | Papers | Formalized | In progress | Partly covered | To do |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | [1. Algebraic connectivity and effective resistance](#1-algebraic-connectivity-and-effective-resistance) | 13 | 1 | 0 | 0 | 12 |
-| [2. Edge connectivity augmentation](#2-edge-connectivity-augmentation) | 15 | 0 | 0 | 0 | 15 |
+| [2. Edge connectivity augmentation](#2-edge-connectivity-augmentation) | 15 | 0 | 1 | 0 | 14 |
 | [3. Spectral radius and vulnerability](#3-spectral-radius-and-vulnerability) | 8 | 1 | 0 | 0 | 7 |
 | [4. Diameter and distances](#4-diameter-and-distances) | 7 | 0 | 0 | 0 | 7 |
 | [5. Critical vertices and edges](#5-critical-vertices-and-edges) | 10 | 0 | 0 | 0 | 10 |
-| **All** | **53** | **2** | **0** | **0** | **51** |
+| **All** | **53** | **2** | **1** | **0** | **50** |
 
 <!-- END catalog:summary -->
 
@@ -71,7 +71,7 @@ The starred papers (★) are a shorter route through the field.
 
 - [ ] Eswaran, Tarjan (1976), [Augmentation Problems](https://doi.org/10.1137/0205044)
 - [ ] Frederickson, Ja’Ja’ (1981), [Approximation Algorithms for Several Graph Augmentation Problems](https://doi.org/10.1137/0210019)
-- [ ] ★ Watanabe, Nakamura (1987), [Edge-connectivity augmentation problems](https://doi.org/10.1016/0022-0000(87)90038-9)
+- [ ] ★ Watanabe, Nakamura (1987), [Edge-connectivity augmentation problems](https://doi.org/10.1016/0022-0000(87)90038-9), in progress
 - [ ] Frank (1992), [Augmenting Graphs to Meet Edge-Connectivity Requirements](https://doi.org/10.1137/0405003)
 - [ ] Khuller, Thurimella (1993), [Approximation Algorithms for Graph Augmentation](https://doi.org/10.1006/jagm.1993.1010)
 - [ ] Khuller, Vishkin (1994), [Biconnectivity approximations and graph carvings](https://doi.org/10.1145/174652.174654)

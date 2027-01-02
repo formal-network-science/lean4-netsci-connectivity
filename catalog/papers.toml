@@ -258,7 +258,7 @@ title = "Edge-connectivity augmentation problems"
 url = "https://doi.org/10.1016/0022-0000(87)90038-9"
 kind = "theory"
 root = "Watanabe1987"
-status = "todo"
+status = "in-progress"
 starred = true
 
 [[paper]]

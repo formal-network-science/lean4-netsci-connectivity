@@ -256,9 +256,11 @@ authors = "Watanabe, Nakamura"
 year = "1987"
 title = "Edge-connectivity augmentation problems"
 url = "https://doi.org/10.1016/0022-0000(87)90038-9"
-kind = "theory"
+kind = "theory+algorithm"
 root = "Watanabe1987"
-status = "in-progress"
+status = "formalized"
+commit = "b2add5956b48a9f7fb1deff7764b04fe80b87b47"
+builds_on = ["menger1927"]
 starred = true
 
 [[paper]]

@@ -68,7 +68,7 @@ url = "https://doi.org/10.1109/cdc.2006.377282"
 kind = "theory+algorithm"
 root = "Ghosh2006"
 status = "formalized"
-commit = "38b24c2fafc9d50c6bf19caff61da0b4f1982655"
+commit = "1b80a03201a9f313bc62a02036052b2084311da6"
 builds_on = ["fiedler1973"]
 note = "In the 45th IEEE Conference on Decision and Control (CDC 2006), pp. 6605-6611."
 
@@ -259,7 +259,7 @@ url = "https://doi.org/10.1016/0022-0000(87)90038-9"
 kind = "theory+algorithm"
 root = "Watanabe1987"
 status = "formalized"
-commit = "b2add5956b48a9f7fb1deff7764b04fe80b87b47"
+commit = "0bb2d68639bc4319b9be16c2dafb5e780d993d5b"
 builds_on = ["menger1927"]
 starred = true
 
@@ -439,7 +439,7 @@ url = "https://doi.org/10.1109/icdm.2010.54"
 kind = "theory+algorithm"
 root = "Tong2010"
 status = "formalized"
-commit = "e717cfe86dc731e1f3e2b70870b6d49780b23110"
+commit = "5ae1692494e47399a4b74e12f58595a169278bb1"
 note = "In the 2010 IEEE International Conference on Data Mining (ICDM 2010), pp. 1091-1096."
 
 [[paper]]
